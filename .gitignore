@@ -1,0 +1,57 @@
+# Estado local de Terraform: contiene identificadores y metadatos del despliegue.
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform.tfstate.lock.info
+
+# Directorio de trabajo e instalación local de plugins de Terraform.
+.terraform/
+**/.terraform/
+.external_modules/
+
+# Archivos de variables locales o sensibles. Los tfvars de environments/
+# permanecen versionados porque solo contienen configuración no secreta.
+terraform.tfvars
+terraform.tfvars.json
+*.auto.tfvars
+*.auto.tfvars.json
+secrets.tfvars
+secrets.tfvars.json
+backend.local.hcl
+
+# Credenciales, llaves privadas y configuración local de herramientas.
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+credentials
+credentials.json
+
+# Planes binarios y registros de fallos generados por la CLI.
+*.tfplan
+*.plan
+crash.log
+crash.*.log
+
+# Archivos de sobrescritura local y configuración personal de la CLI.
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Temporales y metadatos de sistemas operativos y editores.
+tmp/
+temp/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
